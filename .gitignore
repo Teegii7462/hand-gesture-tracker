@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+models/*.task
+hand_profile.json
+hand_model.joblib
+gestures_dataset.csv
+*.egg-info/
+.DS_Store
